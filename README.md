@@ -16,7 +16,7 @@ StayWise transforms hotel reservation data into actionable business insights thr
 
 ## 🌐 Live Application
 
-**Access StayWise:** [[Open StayWise Dashboard](YOUR_STREAMLIT_APP_URL)](https://hotel-reservation-analysis-vvtnvw4qnd9jvh3renaryc.streamlit.app/).
+**Access StayWise:** [[Open StayWise Dashboard](https://hotel-reservation-analysis-vvtnvw4qnd9jvh3renaryc.streamlit.app/)].
 
 ---
 
